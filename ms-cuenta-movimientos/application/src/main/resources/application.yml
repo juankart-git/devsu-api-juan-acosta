@@ -1,0 +1,28 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: ms-cuenta-movimientos
+  rabbitmq:
+    host: ${RABBITMQ_HOST:localhost}
+    port: ${RABBITMQ_PORT:5672}
+    username: ${RABBITMQ_USER:guest}
+    password: ${RABBITMQ_PASSWORD:guest}
+    connection-timeout: 2s
+    listener:
+      simple:
+        # Si la BD esta caida el mensaje se reintenta con backoff y luego se reencola (no se pierde).
+        default-requeue-rejected: true
+        retry:
+          enabled: true
+          max-attempts: 3
+          initial-interval: 1s
+          multiplier: 2
+          max-interval: 10s
+  r2dbc:
+    url: ${R2DBC_URL:r2dbc:postgresql://localhost:5432/bankdb}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+
+

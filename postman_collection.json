@@ -1,0 +1,732 @@
+{
+    "info":  {
+                 "description":  "Operaciones de ms-cliente-persona (8081) y ms-cuenta-movimientos (8082). Ejecutar en orden: clientes, cuentas, movimientos, reportes.",
+                 "name":  "Devsu Bank Reactive APIs",
+                 "schema":  "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+             },
+    "variable":  [
+                     {
+                         "key":  "baseUrlClientes",
+                         "value":  "http://localhost:8081"
+                     },
+                     {
+                         "key":  "baseUrlCuentas",
+                         "value":  "http://localhost:8082"
+                     }
+                 ],
+    "item":  [
+                 {
+                     "name":  "ms-cliente-persona",
+                     "item":  [
+                                  {
+                                      "name":  "Crear cliente - Jose Lema",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\r\n    \"clienteId\":  \"jose-lema\",\r\n    \"nombre\":  \"Jose Lema\",\r\n    \"genero\":  \"M\",\r\n    \"edad\":  35,\r\n    \"identificacion\":  \"1711111111\",\r\n    \"direccion\":  \"Otavalo sn y principal\",\r\n    \"telefono\":  \"098254785\",\r\n    \"contrasena\":  \"1234\",\r\n    \"estado\":  true\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               },
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "POST",
+                                                      "url":  {
+                                                                  "host":  [
+                                                                               "{{baseUrlClientes}}"
+                                                                           ],
+                                                                  "raw":  "{{baseUrlClientes}}/clientes",
+                                                                  "path":  [
+                                                                               "clientes"
+                                                                           ]
+                                                              },
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "Crear cliente - Marianela Montalvo",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\r\n    \"clienteId\":  \"marianela-montalvo\",\r\n    \"nombre\":  \"Marianela Montalvo\",\r\n    \"genero\":  \"F\",\r\n    \"edad\":  30,\r\n    \"identificacion\":  \"1722222222\",\r\n    \"direccion\":  \"Amazonas y NNUU\",\r\n    \"telefono\":  \"097548965\",\r\n    \"contrasena\":  \"5678\",\r\n    \"estado\":  true\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               },
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "POST",
+                                                      "url":  {
+                                                                  "host":  [
+                                                                               "{{baseUrlClientes}}"
+                                                                           ],
+                                                                  "raw":  "{{baseUrlClientes}}/clientes",
+                                                                  "path":  [
+                                                                               "clientes"
+                                                                           ]
+                                                              },
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "Crear cliente - Juan Osorio",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\r\n    \"clienteId\":  \"juan-osorio\",\r\n    \"nombre\":  \"Juan Osorio\",\r\n    \"genero\":  \"M\",\r\n    \"edad\":  28,\r\n    \"identificacion\":  \"1733333333\",\r\n    \"direccion\":  \"13 de junio y equinoccial\",\r\n    \"telefono\":  \"098874587\",\r\n    \"contrasena\":  \"1245\",\r\n    \"estado\":  true\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               },
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "POST",
+                                                      "url":  {
+                                                                  "host":  [
+                                                                               "{{baseUrlClientes}}"
+                                                                           ],
+                                                                  "raw":  "{{baseUrlClientes}}/clientes",
+                                                                  "path":  [
+                                                                               "clientes"
+                                                                           ]
+                                                              },
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "Listar clientes",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  {
+                                                                  "host":  [
+                                                                               "{{baseUrlClientes}}"
+                                                                           ],
+                                                                  "raw":  "{{baseUrlClientes}}/clientes",
+                                                                  "path":  [
+                                                                               "clientes"
+                                                                           ]
+                                                              },
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "Obtener cliente por clienteId",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  {
+                                                                  "host":  [
+                                                                               "{{baseUrlClientes}}"
+                                                                           ],
+                                                                  "raw":  "{{baseUrlClientes}}/clientes/jose-lema",
+                                                                  "path":  [
+                                                                               "clientes",
+                                                                               "jose-lema"
+                                                                           ]
+                                                              },
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "Actualizar cliente",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\r\n    \"clienteId\":  \"jose-lema\",\r\n    \"nombre\":  \"Jose Lema\",\r\n    \"genero\":  \"M\",\r\n    \"edad\":  36,\r\n    \"identificacion\":  \"1711111111\",\r\n    \"direccion\":  \"Otavalo sn y principal\",\r\n    \"telefono\":  \"098254785\",\r\n    \"contrasena\":  \"1234\",\r\n    \"estado\":  true\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               },
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "PUT",
+                                                      "url":  {
+                                                                  "host":  [
+                                                                               "{{baseUrlClientes}}"
+                                                                           ],
+                                                                  "raw":  "{{baseUrlClientes}}/clientes/jose-lema",
+                                                                  "path":  [
+                                                                               "clientes",
+                                                                               "jose-lema"
+                                                                           ]
+                                                              },
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "Eliminar cliente",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "url":  {
+                                                                  "host":  [
+                                                                               "{{baseUrlClientes}}"
+                                                                           ],
+                                                                  "raw":  "{{baseUrlClientes}}/clientes/juan-osorio",
+                                                                  "path":  [
+                                                                               "clientes",
+                                                                               "juan-osorio"
+                                                                           ]
+                                                              },
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "ms-cuenta-movimientos",
+                     "item":  [
+                                  {
+                                      "name":  "Cuentas",
+                                      "item":  [
+                                                   {
+                                                       "name":  "Crear cuenta 478758 - Ahorros (Jose Lema)",
+                                                       "request":  {
+                                                                       "body":  {
+                                                                                    "raw":  "{\r\n    \"numeroCuenta\":  \"478758\",\r\n    \"tipoCuenta\":  \"AHORROS\",\r\n    \"saldoInicial\":  2000,\r\n    \"estado\":  true,\r\n    \"clienteId\":  \"jose-lema\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                },
+                                                                                    "mode":  "raw"
+                                                                                },
+                                                                       "method":  "POST",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/cuentas",
+                                                                                   "path":  [
+                                                                                                "cuentas"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Crear cuenta 225487 - Corriente (Marianela)",
+                                                       "request":  {
+                                                                       "body":  {
+                                                                                    "raw":  "{\r\n    \"numeroCuenta\":  \"225487\",\r\n    \"tipoCuenta\":  \"CORRIENTE\",\r\n    \"saldoInicial\":  100,\r\n    \"estado\":  true,\r\n    \"clienteId\":  \"marianela-montalvo\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                },
+                                                                                    "mode":  "raw"
+                                                                                },
+                                                                       "method":  "POST",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/cuentas",
+                                                                                   "path":  [
+                                                                                                "cuentas"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Crear cuenta 495878 - Ahorros (Juan Osorio)",
+                                                       "request":  {
+                                                                       "body":  {
+                                                                                    "raw":  "{\r\n    \"numeroCuenta\":  \"495878\",\r\n    \"tipoCuenta\":  \"AHORROS\",\r\n    \"saldoInicial\":  0,\r\n    \"estado\":  true,\r\n    \"clienteId\":  \"juan-osorio\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                },
+                                                                                    "mode":  "raw"
+                                                                                },
+                                                                       "method":  "POST",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/cuentas",
+                                                                                   "path":  [
+                                                                                                "cuentas"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Crear cuenta 496825 - Ahorros (Marianela)",
+                                                       "request":  {
+                                                                       "body":  {
+                                                                                    "raw":  "{\r\n    \"numeroCuenta\":  \"496825\",\r\n    \"tipoCuenta\":  \"AHORROS\",\r\n    \"saldoInicial\":  540,\r\n    \"estado\":  true,\r\n    \"clienteId\":  \"marianela-montalvo\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                },
+                                                                                    "mode":  "raw"
+                                                                                },
+                                                                       "method":  "POST",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/cuentas",
+                                                                                   "path":  [
+                                                                                                "cuentas"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Crear cuenta 585545 - Corriente (Jose Lema)",
+                                                       "request":  {
+                                                                       "body":  {
+                                                                                    "raw":  "{\r\n    \"numeroCuenta\":  \"585545\",\r\n    \"tipoCuenta\":  \"CORRIENTE\",\r\n    \"saldoInicial\":  1000,\r\n    \"estado\":  true,\r\n    \"clienteId\":  \"jose-lema\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                },
+                                                                                    "mode":  "raw"
+                                                                                },
+                                                                       "method":  "POST",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/cuentas",
+                                                                                   "path":  [
+                                                                                                "cuentas"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Listar cuentas",
+                                                       "request":  {
+                                                                       "method":  "GET",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/cuentas",
+                                                                                   "path":  [
+                                                                                                "cuentas"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Obtener cuenta por numero",
+                                                       "request":  {
+                                                                       "method":  "GET",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/cuentas/478758",
+                                                                                   "path":  [
+                                                                                                "cuentas",
+                                                                                                "478758"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Actualizar cuenta",
+                                                       "request":  {
+                                                                       "body":  {
+                                                                                    "raw":  "{\r\n    \"numeroCuenta\":  \"478758\",\r\n    \"tipoCuenta\":  \"AHORROS\",\r\n    \"saldoInicial\":  2000,\r\n    \"estado\":  true,\r\n    \"clienteId\":  \"jose-lema\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                },
+                                                                                    "mode":  "raw"
+                                                                                },
+                                                                       "method":  "PUT",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/cuentas/478758",
+                                                                                   "path":  [
+                                                                                                "cuentas",
+                                                                                                "478758"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   }
+                                               ]
+                                  },
+                                  {
+                                      "name":  "Movimientos",
+                                      "item":  [
+                                                   {
+                                                       "name":  "Retiro 575 - cuenta 478758",
+                                                       "request":  {
+                                                                       "body":  {
+                                                                                    "raw":  "{\r\n    \"tipoMovimiento\":  \"RETIRO\",\r\n    \"valor\":  \"-575\",\r\n    \"numeroCuenta\":  \"478758\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                },
+                                                                                    "mode":  "raw"
+                                                                                },
+                                                                       "method":  "POST",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/movimientos",
+                                                                                   "path":  [
+                                                                                                "movimientos"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Deposito 600 - cuenta 225487",
+                                                       "request":  {
+                                                                       "body":  {
+                                                                                    "raw":  "{\r\n    \"tipoMovimiento\":  \"DEPOSITO\",\r\n    \"valor\":  600,\r\n    \"numeroCuenta\":  \"225487\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                },
+                                                                                    "mode":  "raw"
+                                                                                },
+                                                                       "method":  "POST",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/movimientos",
+                                                                                   "path":  [
+                                                                                                "movimientos"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Deposito 150 - cuenta 495878",
+                                                       "request":  {
+                                                                       "body":  {
+                                                                                    "raw":  "{\r\n    \"tipoMovimiento\":  \"DEPOSITO\",\r\n    \"valor\":  150,\r\n    \"numeroCuenta\":  \"495878\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                },
+                                                                                    "mode":  "raw"
+                                                                                },
+                                                                       "method":  "POST",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/movimientos",
+                                                                                   "path":  [
+                                                                                                "movimientos"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Retiro 540 - cuenta 496825",
+                                                       "request":  {
+                                                                       "body":  {
+                                                                                    "raw":  "{\r\n    \"tipoMovimiento\":  \"RETIRO\",\r\n    \"valor\":  \"-540\",\r\n    \"numeroCuenta\":  \"496825\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                },
+                                                                                    "mode":  "raw"
+                                                                                },
+                                                                       "method":  "POST",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/movimientos",
+                                                                                   "path":  [
+                                                                                                "movimientos"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Retiro sin saldo (422 - Saldo no disponible)",
+                                                       "request":  {
+                                                                       "body":  {
+                                                                                    "raw":  "{\r\n    \"tipoMovimiento\":  \"RETIRO\",\r\n    \"valor\":  \"-99999\",\r\n    \"numeroCuenta\":  \"478758\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                },
+                                                                                    "mode":  "raw"
+                                                                                },
+                                                                       "method":  "POST",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/movimientos",
+                                                                                   "path":  [
+                                                                                                "movimientos"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Listar movimientos",
+                                                       "request":  {
+                                                                       "method":  "GET",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/movimientos",
+                                                                                   "path":  [
+                                                                                                "movimientos"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Actualizar movimiento",
+                                                       "request":  {
+                                                                       "body":  {
+                                                                                    "raw":  "{\r\n    \"tipoMovimiento\":  \"DEPOSITO\",\r\n    \"valor\":  600,\r\n    \"numeroCuenta\":  \"225487\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                },
+                                                                                    "mode":  "raw"
+                                                                                },
+                                                                       "method":  "PUT",
+                                                                       "url":  {
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/movimientos/1",
+                                                                                   "path":  [
+                                                                                                "movimientos",
+                                                                                                "1"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   }
+                                               ]
+                                  },
+                                  {
+                                      "name":  "Reportes",
+                                      "item":  [
+                                                   {
+                                                       "name":  "Estado de cuenta - Marianela Montalvo",
+                                                       "request":  {
+                                                                       "method":  "GET",
+                                                                       "url":  {
+                                                                                   "query":  [
+                                                                                                 {
+                                                                                                     "key":  "cliente",
+                                                                                                     "value":  "marianela-montalvo"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "key":  "fechaInicio",
+                                                                                                     "value":  "2022-02-01"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "key":  "fechaFin",
+                                                                                                     "value":  "2026-12-31"
+                                                                                                 }
+                                                                                             ],
+                                                                                   "host":  [
+                                                                                                "{{baseUrlCuentas}}"
+                                                                                            ],
+                                                                                   "raw":  "{{baseUrlCuentas}}/reportes?cliente=marianela-montalvo\u0026fechaInicio=2022-02-01\u0026fechaFin=2026-12-31",
+                                                                                   "path":  [
+                                                                                                "reportes"
+                                                                                            ]
+                                                                               },
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Content-Type",
+                                                                                          "value":  "application/json"
+                                                                                      }
+                                                                                  ]
+                                                                   }
+                                                   }
+                                               ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Documentacion OpenAPI",
+                     "item":  [
+                                  {
+                                      "name":  "ms-cliente-persona - OpenAPI JSON",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrlClientes}}/v3/api-docs"
+                                                              }
+                                                  }
+                                  },
+                                  {
+                                      "name":  "ms-cliente-persona - Swagger UI",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrlClientes}}/swagger-ui.html"
+                                                              }
+                                                  }
+                                  },
+                                  {
+                                      "name":  "ms-cuenta-movimientos - OpenAPI JSON",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrlCuentas}}/v3/api-docs"
+                                                              }
+                                                  }
+                                  },
+                                  {
+                                      "name":  "ms-cuenta-movimientos - Swagger UI",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrlCuentas}}/swagger-ui.html"
+                                                              }
+                                                  }
+                                  }
+                              ]
+                 }
+             ]
+}
