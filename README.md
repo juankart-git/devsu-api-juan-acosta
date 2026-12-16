@@ -2,7 +2,14 @@
 
 Implementacion de 2 microservicios reactivos con Java 21, Spring Boot 4, WebFlux funcional (Router/Handler), R2DBC y RabbitMQ, siguiendo un enfoque de arquitectura hexagonal.
 
+Repositorio: <https://github.com/juankart-git/devsu-api-juan-acosta>
+
+```powershell
+git clone https://github.com/juankart-git/devsu-api-juan-acosta.git
+```
+
 ## Microservicios
+
 
 - `ms-cliente-persona` (puerto `8081`): CRUD de clientes/personas y publicacion de eventos de cliente.
 - `ms-cuenta-movimientos` (puerto `8082`): CRU de cuentas/movimientos, validacion de saldo y reportes.
